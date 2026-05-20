@@ -15,7 +15,7 @@ const Navbar = ({ onNavigate, activeView }) => {
       icon: '📦',
       submenu: [
         { id: 'product-list', label: 'Product List' },
-        { id: 'category', label: 'Category Management' },
+        { id: 'category-management', label: 'Category Management' },
         { id: 'brand', label: 'Brand Management' },
         { id: 'inventory', label: 'Inventory Management' },
         { id: 'stock-logs', label: 'Stock Logs' },

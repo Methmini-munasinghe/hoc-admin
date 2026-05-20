@@ -466,7 +466,7 @@ const ProductListPage = ({ onAddProduct, onEditProduct, onNavigate }) => {
           <div className="w-full max-w-sm rounded-lg bg-white p-5 shadow-lg">
             <h3 className="text-base font-semibold text-gray-800">Confirm Delete</h3>
             <p className="mt-2 text-sm text-gray-600">
-              Are you sure you want to delete the selected product(s)? This will deactivate them.
+              Are you sure you want to delete the selected product? 
             </p>
             <div className="mt-5 flex justify-end gap-2">
               <button
